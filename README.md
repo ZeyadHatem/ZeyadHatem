@@ -9,7 +9,7 @@
 
 ▶ **Meet me in 85 seconds**: who I am, how I got into testing, and my three projects.
 
-https://github.com/user-attachments/assets/6b5fc0cb-a65c-4a66-9eac-4e8834633add
+https://github.com/user-attachments/assets/59abd320-aa00-4719-8ed6-48f7fb2f62d5
 
 ---
 
