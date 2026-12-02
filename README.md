@@ -7,7 +7,9 @@
 - 🔌 API testing with Postman · performance testing with JMeter · root-cause analysis in Grafana · clear bugs in JIRA
 - 📱 Mobile app testing on Android & iOS (Flutter, React Native)
 
-▶ **[Meet me in 85 seconds](https://github.com/ZeyadHatem/QA-Portfolio/blob/main/media/zeyad-hatem-intro.mp4)**: who I am, how I got into testing, and my three projects.
+▶ **Meet me in 85 seconds**: who I am, how I got into testing, and my three projects.
+
+https://github.com/user-attachments/assets/6b5fc0cb-a65c-4a66-9eac-4e8834633add
 
 ---
 
@@ -17,7 +19,7 @@
 Automated end-to-end testing of a Paymob payment integration: 6 payment journeys, HMAC callback verification,
 UI tests on the real checkout and 3D Secure pages, security tests.
 **96 automated tests · 100% passing · runs daily on GitHub Actions**
-`Java` `REST Assured` `Selenium` `TestNG` `Allure` `GitHub Actions` · [▶ Walkthrough video](https://github.com/ZeyadHatem/nile-fitness-payment-qa/blob/main/docs/media/walkthrough.mp4)
+`Java` `REST Assured` `Selenium` `TestNG` `Allure` `GitHub Actions` · [▶ Walkthrough video](https://github.com/ZeyadHatem/nile-fitness-payment-qa#walkthrough-video)
 
 #### 🧪 Manual, API & Performance Testing
 
@@ -31,7 +33,7 @@ Full QA cycle on an Android app: test plan, RTM, functional, API and performance
 **[MySQL Database Testing — Sakila](https://github.com/ZeyadHatem/mysql-database-testing)**
 SQL tests on the official MySQL sample database: schema, data integrity, business rules, constraints and triggers.
 **34 SQL test cases · 5 data defects found · runs on a fresh MySQL 8 server in GitHub Actions**
-`MySQL` `SQL` `Bash` `GitHub Actions` · [▶ Walkthrough video](https://github.com/ZeyadHatem/mysql-database-testing/blob/main/docs/media/walkthrough.mp4)
+`MySQL` `SQL` `Bash` `GitHub Actions` · [▶ Walkthrough video](https://github.com/ZeyadHatem/mysql-database-testing#walkthrough-video)
 
 ---
 
