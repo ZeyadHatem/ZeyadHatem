@@ -7,6 +7,8 @@
 - 🔌 API testing with Postman · performance testing with JMeter · root-cause analysis in Grafana · clear bugs in JIRA
 - 📱 Mobile app testing on Android & iOS (Flutter, React Native)
 
+▶ **[Meet me in 85 seconds](https://github.com/ZeyadHatem/QA-Portfolio/blob/main/media/zeyad-hatem-intro.mp4)**: who I am, how I got into testing, and my three projects.
+
 ---
 
 #### 🤖 Test Automation
