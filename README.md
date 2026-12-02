@@ -24,8 +24,15 @@ Full QA cycle on an Android app: test plan, RTM, functional, API and performance
 **331 test cases · 206 defects logged with evidence**
 `Postman` `JMeter` `JIRA` `Android` · [▶ Walkthrough video](https://drive.google.com/file/d/1yIW4JJjrsfS21NBMvgjkxfOnARQasqMp/view?usp=sharing)
 
+#### 🗄️ Database & SQL Testing
+
+**[MySQL Database Testing — Sakila](https://github.com/ZeyadHatem/mysql-database-testing)**
+SQL tests on the official MySQL sample database: schema, data integrity, business rules, constraints and triggers.
+**34 SQL test cases · 5 data defects found · runs on a fresh MySQL 8 server in GitHub Actions**
+`MySQL` `SQL` `Bash` `GitHub Actions` · [▶ Walkthrough video](https://github.com/ZeyadHatem/mysql-database-testing/blob/main/docs/media/walkthrough.mp4)
+
 ---
 
-**Tools:** Java · REST Assured · Selenium · TestNG · Allure · GitHub Actions · Postman · JMeter · JIRA · Grafana · SQL · Git
+**Tools:** Java · REST Assured · Selenium · TestNG · Allure · GitHub Actions · Postman · JMeter · JIRA · Grafana · MySQL · SQL · Git
 
 📂 [Full QA Portfolio](https://github.com/ZeyadHatem/QA-Portfolio) · 📫 [LinkedIn](https://www.linkedin.com/in/zeyadhatem99/) · zeyadhatem456@gmail.com
