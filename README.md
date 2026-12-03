@@ -1,3 +1,5 @@
+<img src="assets/banner.png" alt="Zeyad Hatem Radwan, Software Test Engineer, FinTech and Payments" width="100%">
+
 ### Hi, I'm Zeyad 👋
 
 **Software Test Engineer in FinTech** — I test live payment integrations at [Paymob](https://paymob.com) across web, mobile and APIs, and build test automation in Java.
