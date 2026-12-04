@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Zeyad Hatem Radwan, Software Test Engineer, FinTech and Payments" width="100%">
+<picture><source media="(max-width: 600px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" alt="Zeyad Hatem Radwan, Software Test Engineer, FinTech and Payments" width="100%"></picture>
 
 <p align="center"><a href="https://www.linkedin.com/in/zeyadhatem99/"><img src="assets/badges/linkedin.svg" alt="LinkedIn profile" height="34"></a> <a href="mailto:zeyadhatem456@gmail.com"><img src="assets/badges/email.svg" alt="Email: zeyadhatem456@gmail.com" height="34"></a> <a href="https://github.com/ZeyadHatem/QA-Portfolio"><img src="assets/badges/portfolio.svg" alt="Full QA Portfolio" height="34"></a></p>
 
@@ -6,13 +6,13 @@
 
 **Software Test Engineer in FinTech** — I test live payment integrations at [Paymob](https://paymob.com) across web, mobile and APIs, and build test automation in Java.
 
-<p><img src="assets/icons/search.svg" alt="" width="32" height="32" align="middle">&nbsp; End-to-end, functional, negative and edge-case testing — cards, mobile wallets, BNPL</p>
+<p><img src="assets/icons/search.svg" alt="" width="32" height="32" align="left">&nbsp; End-to-end, functional, negative and edge-case testing — cards, mobile wallets, BNPL<br clear="left"></p>
 
-<p><img src="assets/icons/auto.svg" alt="" width="32" height="32" align="middle">&nbsp; Test automation with <b>REST Assured, Selenium and TestNG</b>, running in CI on GitHub Actions</p>
+<p><img src="assets/icons/auto.svg" alt="" width="32" height="32" align="left">&nbsp; Test automation with <b>REST Assured, Selenium and TestNG</b>, running in CI on GitHub Actions<br clear="left"></p>
 
-<p><img src="assets/icons/api.svg" alt="" width="32" height="32" align="middle">&nbsp; API testing with Postman · performance testing with JMeter · root-cause analysis in Grafana · clear bugs in JIRA</p>
+<p><img src="assets/icons/api.svg" alt="" width="32" height="32" align="left">&nbsp; API testing with Postman · performance testing with JMeter · root-cause analysis in Grafana · clear bugs in JIRA<br clear="left"></p>
 
-<p><img src="assets/icons/mobile.svg" alt="" width="32" height="32" align="middle">&nbsp; Mobile app testing on Android &amp; iOS (Flutter, React Native)</p>
+<p><img src="assets/icons/mobile.svg" alt="" width="32" height="32" align="left">&nbsp; Mobile app testing on Android &amp; iOS (Flutter, React Native)<br clear="left"></p>
 
 ## Projects
 
@@ -33,10 +33,7 @@ https://github.com/user-attachments/assets/b5447143-b270-4005-9f1b-7cb7b32badb6
 
 ## Toolbox
 
-<img src="assets/toolbox/test-automation.svg" alt="Test automation: Java, REST Assured, Selenium, TestNG, Allure"><br>
-<img src="assets/toolbox/api-performance.svg" alt="API and performance: Postman, JMeter"><br>
-<img src="assets/toolbox/database.svg" alt="Database: MySQL, SQL"><br>
-<img src="assets/toolbox/ci-tracking.svg" alt="CI and tracking: GitHub Actions, Git, JIRA, Grafana">
+<picture><source media="(max-width: 600px)" srcset="assets/toolbox-mobile.svg"><img src="assets/toolbox.svg" alt="Toolbox. Test automation: Java, REST Assured, Selenium, TestNG, Allure. API and performance: Postman, JMeter. Database: MySQL, SQL. CI and tracking: GitHub Actions, Git, JIRA, Grafana."></picture>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
